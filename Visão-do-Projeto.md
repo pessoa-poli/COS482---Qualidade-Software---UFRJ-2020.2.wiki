@@ -4,6 +4,6 @@
 Descrição do que o sistema faz como um todo. (Colocar diagrama BPMN aqui)
 ### Stakeholders
 
-### Requisitos de Funcionais
+### Requisitos Funcionais
 
 ### Requisitos não funcionais

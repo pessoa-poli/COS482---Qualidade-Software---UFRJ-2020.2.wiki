@@ -2,7 +2,7 @@
 Levar ao mercado uma nova opção para que pessoas possam agendar suas viagens online, de forma prática, rápida e segura.
 
 ### Introdução
-
+Dentro do escopo da disciplina COS482 da UFRJ, foi proposto o desenvolvimento e modelagem de um processo utilizando BPMN para compreensão de sistemas PAIS (Process Aware Information Systems).
 
 ### Objetivo
 Desenvolver uma aplicação através de uma modelagem tendo em mente os princípios de um sistema PAIS, utilizando a ferramenta de automação e deploy de sistemas que integra a maquina de workflow camunda e o gerador de código jhipster, desenvolvida pelo grupo de pesquisa [Agilekip](https://agilekip.com/)

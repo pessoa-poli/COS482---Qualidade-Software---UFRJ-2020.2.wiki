@@ -1,0 +1,1 @@
+### Durante a execução do tutorial, o grupo enfrentou alguns problemas, que serão documentados nesta página.

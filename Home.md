@@ -5,3 +5,5 @@ Welcome to the COS482---Qualidade-Software---PLE-2020.2 wiki!
 * [[Documento de visão|Visão do Projeto]]
 
 * [[Erros encontrados|Documentação de erros encontrados]]
+
+* [[Checklist de qualidade|Checklist de qualidade]]

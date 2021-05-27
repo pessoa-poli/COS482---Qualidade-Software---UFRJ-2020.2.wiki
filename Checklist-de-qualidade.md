@@ -1,1 +1,1 @@
-### Abaixo apresentamos o resultado na análise de qualidade do BPMN gerado para matéria
+### Abaixo apresentamos o resultado da análise de qualidade do BPMN gerado para matéria

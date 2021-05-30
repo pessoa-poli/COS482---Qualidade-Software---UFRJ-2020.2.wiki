@@ -1,6 +1,6 @@
-### Durante a execução do tutorial, o grupo enfrentou alguns problemas, que serão documentados nesta página.
+# Durante a execução do tutorial, o grupo enfrentou alguns problemas, que serão documentados nesta página.
 
-***
+## Execução do comando ./mvnw:
 
 * Primeira execução do ./mvnw
 
@@ -8,3 +8,4 @@
 ![Screenshot from 2021-05-30 18-28-54](https://user-images.githubusercontent.com/16651018/120120756-cecfee80-c175-11eb-93cf-0761165ea0f7.png)
 
 * Segunda execução, use "sudo ./mvnw". Caso contrário a aplicação não ficará em execução no background.
+

@@ -2,7 +2,7 @@
 
 ***
 
-A definição das perguntas abaixo respondidas, segue o modelo do paper [**A Checklist-Based Inspection Technique for Business Process Models**](https://moodle.cos.ufrj.br/pluginfile.php/13766/mod_resource/content/1/BPMv21_1%20%282%29.pdf)
+A definição das perguntas abaixo respondidas segue o modelo do paper [**A Checklist-Based Inspection Technique for Business Process Models**](https://moodle.cos.ufrj.br/pluginfile.php/13766/mod_resource/content/1/BPMv21_1%20%282%29.pdf)
 
 ***
 

@@ -22,4 +22,4 @@ O projeto deverá conter um processo simplificado de Agendamento de viagem, com 
 
 ### Imagem do BPMN
 
-![BPMN Diagram](https://user-images.githubusercontent.com/16651018/117097580-6e9a8800-ad42-11eb-9285-2653a8ad2e94.png)
+![BPMN_update](https://user-images.githubusercontent.com/16651018/120120804-1e161f00-c176-11eb-9e97-a4eb2e3e80b1.png)

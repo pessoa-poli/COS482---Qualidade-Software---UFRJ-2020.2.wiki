@@ -1,5 +1,11 @@
 ### Abaixo apresentamos o resultado da análise de qualidade do BPMN gerado para matéria
 
+***
+
+A definição das perguntas abaixo respondidas, segue o modelo do paper [**A Checklist-Based Inspection Technique for Business Process Models**](https://moodle.cos.ufrj.br/pluginfile.php/13766/mod_resource/content/1/BPMv21_1%20%282%29.pdf)
+
+***
+
 #### Static verification
 1. Are all activities clearly described? Are they easy to understand?
 2. Is there any activity which the description should provide more information?
@@ -13,3 +19,5 @@
 10. Is there any activity associated withan incorrectpool/lane?
 11. Does  each  annotation  is  clearly  and  correctly  described,  containing  only  relevant information regarding the business process?
 12. Is there any annotation in the model that should be represented as an event or even as an activity?
+
+***

@@ -1,6 +1,9 @@
-# Durante a execução do tutorial, o grupo enfrentou alguns problemas, que serão documentados nesta página.
+# Durante a execução do tutorial, utilizando o Linux Ubuntu e Mint, o grupo enfrentou alguns problemas, que serão documentados nesta página.
 
-## Execução do comando ./mvnw:
+## Extensão do Docker no Visual Studio Code não reconhece o container:
+* Caso isso ocorra, basta seguir os passos do tópico "Manage Docker as a non-root user" na seguinte documentação [link](https://docs.docker.com/engine/install/linux-postinstall/)
+
+## Execução do comando ./mvnw
 
 * Primeira execução do ./mvnw
 
